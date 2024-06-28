@@ -2,9 +2,9 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 
 <details>
 
-<summary># Tips for collapsed sections</summary>
+<summary>FishDefs</summary>
 
-### You can add a header
+# FishDefs
 
 You can add text within a collapsed section. 
 
