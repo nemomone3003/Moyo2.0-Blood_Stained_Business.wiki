@@ -9,7 +9,7 @@
   - **ticksToDie**: The ticks that will have to pass while the fish tank is out of power for the harvest to be wasted. Doesn't do anything if the fish tank doesn't have CompProperties_Power with `<compClass>CompPowerTrader</compClass>`.<br>
 $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Default value is 15.000 ticks}$
 
-* When the fish tank fully grows a fish, it will spawn this very same def. This def, therefore, has to be configured to mimmick corpses, as we're spawning "fish corpses":<br>
+* When the fish tank fully grows a fish, it will spawn this very same def. This def, therefore, has to be configured to mimmick corpses, as we're spawning "fish corpses":
 
 <details>
 
