@@ -16,6 +16,7 @@ You probably know this already but it's not bad to have this incase you get derp
 All of the AltitudeLayers in the game, top of the list is the lowest one:
 
 ```
+{
     Terrain,
     TerrainScatter,
     Floor,
@@ -55,6 +56,7 @@ All of the AltitudeLayers in the game, top of the list is the lowest one:
     MapDataOverlay,
     MetaOverlays,
     _Count
+}
 ```
 
 </details>
