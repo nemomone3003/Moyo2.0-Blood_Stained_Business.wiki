@@ -7,11 +7,11 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 
 ```xml
 <modExtensions>
-    <li Class="Moyo2.Moyo2_modExtension">
-        <FishDefs>
-            <li>Fish1_defName</li>
-            <li>Fish2_defName</li>
-        </FishDefs>
-    </li>
+  <li Class="Moyo2.Moyo2_modExtension">
+    <FishDefs>
+      <li>Fish1_defName</li>
+      <li>Fish2_defName</li>
+    </FishDefs>
+  </li>
 </modExtensions>
 ```
