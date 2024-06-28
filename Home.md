@@ -1,1 +1,1 @@
-Documentation for my not code shavvy pal
+Documentation for the XML side of our custom code. Meant for nemonian to know how to use stuff without needing to go through my source.
