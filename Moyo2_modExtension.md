@@ -1,25 +1,11 @@
 We're sharing the same mod extension for all our purposes. So I'll be listing all of our fields here and explaining what they do. Also I'll be dropping an example XML to help you understand.
 
 <details>
-
 <summary>FishDefs</summary>
-
-# FishDefs
-
-You can add text within a collapsed section. 
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
-
-</details>
 
 # FishDefs
 * This field is meant to be used on buildings with the **ThingClass_FishTank** thingClass.
 * This field is a list of **Moyo2.FishDef** items.
-
 ```xml
 <modExtensions>
   <li Class="Moyo2.Moyo2_modExtension">
@@ -30,3 +16,5 @@ You can add an image or a code block, too.
   </li>
 </modExtensions>
 ```
+</details>
+
