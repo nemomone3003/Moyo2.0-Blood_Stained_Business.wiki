@@ -2,8 +2,8 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 
 
 # FishDefs
-* This field is meant to be used on buildings with the ThingClass_FishTank class.
-* This field is a list of `Moyo2.FishDef` items.
+* This field is meant to be used on buildings with the **ThingClass_FishTank** thingClass.
+* This field is a list of **Moyo2.FishDef** items.
 
 ```xml
 <modExtensions>
