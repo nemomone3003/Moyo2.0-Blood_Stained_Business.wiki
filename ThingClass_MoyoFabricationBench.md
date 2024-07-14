@@ -1,0 +1,1 @@
+* This thingClass is meant to go on the abysstech production bench, although you can use it somewhere else if you find it useful. This is what it does:
