@@ -96,3 +96,21 @@ All of the FoodTypeFlags in the game, I'm not sure what the numbers mean:
 ```
 
 </details>
+
+<details>
+<summary>DrugCategory</summary>
+
+### DrugCategory
+All of the DrugCategories in the game, I'm not sure what the numbers mean:
+
+```
+{
+    None,
+    Medical,
+    Social,
+    Hard,
+    Any
+}
+```
+
+</details>
