@@ -11,7 +11,8 @@ $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Default value is 
 
 * The fish tank reads the fishDef's `researchPrerequisites` and will not allow for the fish to be farmed unless all of them are satisfied.
 
-* When the fish tank fully grows a fish, it will spawn this very same def. This def, therefore, has to be configured to mimmick corpses, as we're spawning "fish corpses":
+* When the fish tank fully grows a fish, it will spawn this def. Therefore, this def has to be configured to mimmick corpses, as we're technically spawning "fish corpses".
+    The def also has to have `ThingClass_Fish` set as thingClass, which substracts a bit of durability when eaten, so we mimmick how a corpse can be eaten multiple times.
 
 <details>
 
