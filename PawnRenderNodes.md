@@ -15,7 +15,6 @@ All of the PawnRenderNodes from the DraftedVariant family are used to display 2 
 **Workers**
 * PawnRenderNodeWorker_BodyDraftedVariant. Use this worker for apparel that goes on the body.
 * PawnRenderNodeWorker_HeadDraftedVariant. Use this worker for apparel that goes on the head.
-Workers: PawnRenderNodeWorker_BodyDraftedVariant for apparel that goes on the body. PawnRenderNodeWorker_HeadDraftedVariant for apparel that goes on the head.
 
 **Nodes**
 * PawnRenderNode_DraftedVariant. Use this node for apparel that don't have variations depending on body.
@@ -23,6 +22,25 @@ Workers: PawnRenderNodeWorker_BodyDraftedVariant for apparel that goes on the bo
 
 **Properties**
 
-* PawnRenderNodeProperties_DraftedVariant. These are the configurable fields. It has 2 fields which are self explanatory: draftedTexPath and undraftedTexPath
+* PawnRenderNodeProperties_DraftedVariant. The configurable fields of the DraftedVariants are:
+
+  * draftedTexPath: The texPath that will be used when the pawn is drafted.
+  * undraftedTexPath: The texPath that will be used when the pawn is undrafted.
+
+<details>
+<summary>XML Examples</summary>
+
+```xml
+<modExtensions>
+  <li Class="Moyo2.Moyo2_modExtension">
+    <FishDefs>
+      <li>Fish1_defName</li>
+      <li>Fish2_defName</li>
+    </FishDefs>
+  </li>
+</modExtensions>
+```
+</details>
+
 </details>
 
