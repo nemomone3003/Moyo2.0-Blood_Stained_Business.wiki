@@ -10,10 +10,19 @@ They're divided into 3 components:
 <summary>DraftedVariant</summary>
 
 # DraftedVariant
-All of the pawn render nodes of the DraftedVariant family are used to display 2 different textures depending on if the pawn is drafted or not.
+All of the PawnRenderNodes from the DraftedVariant family are used to display 2 different textures depending on whether the pawn is drafted or not.
 
+**Workers**
+* PawnRenderNodeWorker_BodyDraftedVariant. Use this worker for apparel that goes on the body.
+* PawnRenderNodeWorker_HeadDraftedVariant. Use this worker for apparel that goes on the head.
 Workers: PawnRenderNodeWorker_BodyDraftedVariant for apparel that goes on the body. PawnRenderNodeWorker_HeadDraftedVariant for apparel that goes on the head.
-Nodes: PawnRenderNode_DraftedVariant, for apparel that don't have variations depending on body. PawnRenderNode_GenderedDraftedVariant, for apparel that have variations depending on the body of the pawn.
-Properties: PawnRenderNodeProperties_DraftedVariant has 2 fields which are self explanatory: draftedTexPath qnd undraftedTexPath
+
+**Nodes**
+* PawnRenderNode_DraftedVariant. Use this node for apparel that don't have variations depending on body.
+* PawnRenderNode_GenderedDraftedVariant. Use this node for apparel that have variations depending on the body of the pawn.
+
+**Properties**
+
+* PawnRenderNodeProperties_DraftedVariant. These are the configurable fields. It has 2 fields which are self explanatory: draftedTexPath and undraftedTexPath
 </details>
 
