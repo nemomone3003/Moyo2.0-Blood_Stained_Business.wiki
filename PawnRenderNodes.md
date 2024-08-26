@@ -6,6 +6,8 @@ They're divided into 3 components:
 * PawnRenderNode: Determines what gets drawn.
 * PawnRenderNodeWorker: Determines how and where it gets drawn.
 
+In apparel, they are added to the `<renderNodeProperties />` list, inside the `apparel` tag.
+
 <details>
 <summary>DraftedVariant</summary>
 
@@ -27,20 +29,26 @@ All of the PawnRenderNodes from the DraftedVariant family are used to display 2 
   * draftedTexPath: The texPath that will be used when the pawn is drafted.
   * undraftedTexPath: The texPath that will be used when the pawn is undrafted.
 
-<details>
-<summary>XML Examples</summary>
-
+### XML Examples
 ```xml
-<modExtensions>
-  <li Class="Moyo2.Moyo2_modExtension">
-    <FishDefs>
-      <li>Fish1_defName</li>
-      <li>Fish2_defName</li>
-    </FishDefs>
-  </li>
-</modExtensions>
+<renderNodeProperties>
+    <li Class="Moyo2.PawnRenderNodeProperties_DraftedVariant">
+        <nodeClass>Moyo2.PawnRenderNode_DraftedVariant</nodeClass>
+        <!-- Regular drafted variant, as helmets aren't usually different across bodytypes -->
+        <workerClass>Moyo2.PawnRenderNodeWorker_HeadDraftedVariant</workerClass>
+        <!-- Head Drafted Variant Worker because this is a headgear -->
+        <undraftedTexPath>Apparel/LighthouseArmor/EGvisor_up</undraftedTexPath>
+        <draftedTexPath>Apparel/LighthouseArmor/EGvisor_down</draftedTexPath>
+        <visibleFacing>
+            <li>East</li>
+            <li>North</li>
+            <li>West</li>
+            <li>South</li>
+        </visibleFacing>
+        <baseLayer>73</baseLayer>
+    </li>
+</renderNodeProperties>
 ```
-</details>
 
 </details>
 
