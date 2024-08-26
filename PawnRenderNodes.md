@@ -1,6 +1,9 @@
-A little explanation of PawnRenderNodes, as far as I understand them.
+### A little explanation of PawnRenderNodes, as far as I understand them.
 In 1.5 they reworked the whole rendering system to make it easy to modify, anomalies use it to render tentacles, for example, vanilla uses it for everything related to pawns: hair, apparel on head or body, etc.
-They're divided into 3 components: PawnRenderNodeProperties, which are configurable fields like a ThingCompProperties, the PawnRenderNode, which determines what gets drawn, and the PawnRenderNodeWorker, which says how and where.
+They're divided into 3 components:
+* PawnRenderNodeProperties: Adds configurable fields like a ThingCompProperties.
+* PawnRenderNode: Determines what gets drawn.
+* PawnRenderNodeWorker: Determines how and where it gets drawn.
 
 <details>
 <summary>DraftedVariant</summary>
