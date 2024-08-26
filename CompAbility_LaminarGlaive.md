@@ -6,7 +6,7 @@ Fields:
 Height: Vertical tiles, (default is 2)
 Width: Horizontal tiles, (default is 3)
 
-```
+```xml
         <comps>
             <li Class="Moyo2.CompAbilityProperties_LaminarGlaive">
               <height>2</height>
