@@ -3,20 +3,11 @@ In 1.5 they reworked the whole rendering system to make it easy to modify, anoma
 They're divided into 3 components: PawnRenderNodeProperties, which are configurable fields like a ThingCompProperties, the PawnRenderNode, which determines what gets drawn, and the PawnRenderNodeWorker, which says how and where.
 
 <details>
-<summary>FishDefs</summary>
+<summary>DraftedVariant</summary>
 
-# FishDefs
-* This field is meant to be used on buildings with the **ThingClass_FishTank** thingClass.
-* This field is a list of **Moyo2.FishDef** items.
-```xml
-<modExtensions>
-  <li Class="Moyo2.Moyo2_modExtension">
-    <FishDefs>
-      <li>Fish1_defName</li>
-      <li>Fish2_defName</li>
-    </FishDefs>
-  </li>
-</modExtensions>
-```
+All of the pawn render nodes of the DraftedVariant family are used to display 2 different textures depending on if the pawn is drafted or not:
+Workers: PawnRenderNodeWorker_BodyDraftedVariant for apparel that goes on the body. PawnRenderNodeWorker_HeadDraftedVariant for apparel that goes on the head.
+Nodes: PawnRenderNode_DraftedVariant, for apparel that don't have variations depending on body. PawnRenderNode_GenderedDraftedVariant, for apparel that have variations depending on the body of the pawn.
+Properties: PawnRenderNodeProperties_DraftedVariant has 2 fields which are self explanatory: draftedTexPath qnd undraftedTexPath
 </details>
 
