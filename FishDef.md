@@ -7,7 +7,7 @@
   - **graphicData**: Vanilla's graphicData class. We use it to show the fish growing inside the fish tank.
   - **label**: Name that will show on the fish tank's inspect pannel and messages.
   - **ticksToDie**: The ticks that will have to pass while the fish tank is out of power for the harvest to be wasted. Doesn't do anything if the fish tank doesn't have CompProperties_Power with `<compClass>CompPowerTrader</compClass>`.<br>
-$\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Default value is 15.000 ticks}$
+$\color{lightblue}\textsf{\Large\kern{0.2cm}\normalsize Default value is 15.000 ticks}$
 
 * The fish tank reads the fishDef's `researchPrerequisites` and will not allow for the fish to be farmed unless all of them are satisfied.
 
