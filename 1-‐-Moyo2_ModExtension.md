@@ -3,14 +3,14 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 <details>
 <summary>DeepblueDrugEffectsSettings</summary>
 
-# isDeepblueDrug
+# DeepblueDrugEffectsSettings
+
+### isDeepblueDrug
 * Used on the deepblue drugs to show the different effects in a more readable way. Used to fire the Postfix that fixes multi stage hediffs not showing Effects.
 
-# moodOffsetsGivenPerStage
+### moodOffsetsGivenPerStage
 
 * Used to show any mood offsets caused by the drug. There must be as many <li> as stages are in the HediffDef this modExtension is on.
-
-![Effects shown on Joy](https://cdn.discordapp.com/attachments/1035726993301450803/1288516369780047872/image.png?ex=66f577e2&is=66f42662&hm=dde34eadd96cb141bfcb51b2be619350bf1e83b0c2c9fb9078ef161e3688d03d&)
 
 ```xml
 <modExtensions>
@@ -28,6 +28,9 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
   </li>
 </modExtensions>
 ```
+
+![Effects shown on Joy](https://cdn.discordapp.com/attachments/1035726993301450803/1288516369780047872/image.png?ex=66f577e2&is=66f42662&hm=dde34eadd96cb141bfcb51b2be619350bf1e83b0c2c9fb9078ef161e3688d03d&)
+
 </details>
 
 <details>
