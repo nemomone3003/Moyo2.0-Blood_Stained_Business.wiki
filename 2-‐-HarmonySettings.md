@@ -3,7 +3,7 @@ A custom Def for you to be able to change variables of harmony patches without n
 <details>
 <summary>Transpiler - Hadalshard</summary>
 
-# DeepblueDrugEffectsSettings
+# GenStep_PreciousLump_Generate_Transpiler
 
 ### isDeepblueDrug
 * Used on the deepblue drugs to show the different effects in a more readable way. Used to fire the Postfix that fixes multi stage hediffs not showing Effects.
