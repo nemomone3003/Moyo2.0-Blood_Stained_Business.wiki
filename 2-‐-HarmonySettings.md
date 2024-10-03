@@ -7,9 +7,9 @@ A custom Def for you to be able to change variables of harmony patches without n
 
 All of these fields only applies when generating a lump of hadal spires from the long-range minneral scanner.
 
-* Fields related to this transpiler
-  - **numberOfHadalSpireLumps**: Numbers of lumps that will generate. Every lump is separated from the other, and they can have more than 1 mineable ore.
-  - **hadalSpiresPerLump**: Amount of mineable ore (in this case hadal spires) that will generate per lump.
+Fields related to this transpiler:
+* **numberOfHadalSpireLumps**: Numbers of lumps that will generate. Every lump is separated from the other, and they can have more than 1 mineable ore.
+* **hadalSpiresPerLump**: Amount of mineable ore (in this case hadal spires) that will generate per lump.
 
 </details>
 
