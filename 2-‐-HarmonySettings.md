@@ -5,7 +5,7 @@ A custom Def for you to be able to change variables of harmony patches without n
 
 # GenStep_PreciousLump_Generate_Transpiler
 
-All of these fields only applies when generating a lump of hadal spires.
+All of these fields only applies when generating a lump of hadal spires from the long-range minneral scanner.
 
 * Fields related to this transpiler
   - **numberOfHadalSpireLumps**: Numbers of lumps that will generate. Every lump is separated from the other, and they can have more than 1 mineable ore.
