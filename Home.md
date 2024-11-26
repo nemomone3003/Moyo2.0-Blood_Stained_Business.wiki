@@ -65,7 +65,7 @@ All of the AltitudeLayers in the game, top of the list is the lowest one:
 <summary>FoodType</summary>
 
 ### FoodType
-All of the FoodTypeFlags in the game, I'm not sure what the numbers mean:
+All of the FoodTypeFlags in the game:
 
 ```
 {
@@ -101,7 +101,7 @@ All of the FoodTypeFlags in the game, I'm not sure what the numbers mean:
 <summary>DrugCategory</summary>
 
 ### DrugCategory
-All of the DrugCategories in the game, I'm not sure what the numbers mean:
+All of the DrugCategories in the game:
 
 ```
 {
