@@ -28,7 +28,7 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 </modExtensions>
 ```
 
-![Effects shown on Joy](https://cdn.discordapp.com/attachments/1035726993301450803/1288516369780047872/image.png?ex=66f577e2&is=66f42662&hm=dde34eadd96cb141bfcb51b2be619350bf1e83b0c2c9fb9078ef161e3688d03d&)
+![Effects shown on Joy](https://github.com/user-attachments/assets/73ff9365-f57f-463c-b68c-b711db618f75)
 
 </details>
 
