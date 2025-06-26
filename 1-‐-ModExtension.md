@@ -13,7 +13,7 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 
 ```xml
 <modExtensions>
-  <li Class="Moyo2.Moyo2_modExtension">
+  <li Class="Moyo2.ModExtension">
     <deepblueDrugEffectsSettings>
       <isDeepblueDrug>true</isDeepblueDrug>
       <moodOffsetsGivenPerStage>
@@ -40,7 +40,7 @@ We're sharing the same mod extension for all our purposes. So I'll be listing al
 * This field is a list of **Moyo2.FishDef** items.
 ```xml
 <modExtensions>
-  <li Class="Moyo2.Moyo2_modExtension">
+  <li Class="Moyo2.ModExtension">
     <FishDefs>
       <li>Fish1_defName</li>
       <li>Fish2_defName</li>
