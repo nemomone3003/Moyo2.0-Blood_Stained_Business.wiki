@@ -7,6 +7,7 @@
 * [Mod Extension](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Moyo2.ModExtension)
 * [Harmony Settings](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/HarmonySettings)
 * [PawnRenderNodes](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/PawnRenderNodes)
+* [Special ApparelTags](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Special-ApparelTags)
 * [ThingClass_FishTank](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/ThingClass_FishTank)
 * [FishDef](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/FishDef)
 * [CompAbility_LaminarGlaive](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompAbility_LaminarGlaive)
