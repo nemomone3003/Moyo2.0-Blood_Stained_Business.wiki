@@ -1,3 +1,6 @@
+<details>
+<summary>ConstraintAndOp </summary>
+
 # ConstraintAndOp (Probably to be renamed to ConstraintAND)
 Is enabled when **all** conditions inside the list are met.
 ```xml
@@ -14,6 +17,12 @@ Is enabled when **all** conditions inside the list are met.
     </constraints>
 </constraint>
 ```
+
+</details>
+
+<details>
+<summary>ConstraintAndOp </summary>
+
 # ConstraintOrOp (Probably to be renamed to ConstraintOR)
 Is enabled when **any** condition inside the list are met.
 ```xml
@@ -30,6 +39,12 @@ Is enabled when **any** condition inside the list are met.
     </constraints>
 </constraint>
 ```
+
+</details>
+
+<details>
+<summary>ConstraintAndOp </summary>
+
 # ConstraintNotOp (Probably to be renamed to ConstraintNOT)
 Flips the condition.
 ```xml
@@ -41,3 +56,5 @@ Flips the condition.
     </constraint>
 </constraint>
 ```
+
+</details>
