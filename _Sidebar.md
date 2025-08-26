@@ -4,7 +4,7 @@
 * [FoodType](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki#foodtype)<br>
 * [DrugCategory](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki#drugcategory)<br>
 # Moyo
-* [Mod Extension](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/ModExtension)
+* [Mod Extension](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Moyo2.ModExtension)
 * [Harmony Settings](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/HarmonySettings)
 * [PawnRenderNodes](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/PawnRenderNodes)
 * [ThingClass_FishTank](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/ThingClass_FishTank)
