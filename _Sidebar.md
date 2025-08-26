@@ -13,7 +13,7 @@
 * [PlaceWorker_OnBuilding](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/PlaceWorker_OnBuilding)
 * [ThingClass_MoyoFabricationBench](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/ThingClass_MoyoFabricationBench)
 # HPF
-* CompProperties_ResourceHarvestable
+* [CompProperties_ResourceHarvestable](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompProperties_ResourceHarvestable)
 * Mod Extension
 ### Constraints
 * Logic constraints
