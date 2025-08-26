@@ -18,4 +18,3 @@
 ### [Constraints](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Constraints)
 * Logic constraints
 * Pawn constraints
-* Equipment constraints
