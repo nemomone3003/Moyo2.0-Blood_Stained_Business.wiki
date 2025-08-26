@@ -15,7 +15,7 @@
 # HPF
 * [CompProperties_ResourceHarvestable](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompProperties_ResourceHarvestable)
 * [Mod Extension](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Moyo2_HPF.ModExtension)
-### Constraints
+### [Constraints](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Constraints)
 * Logic constraints
 * Pawn constraints
 * Equipment constraints
