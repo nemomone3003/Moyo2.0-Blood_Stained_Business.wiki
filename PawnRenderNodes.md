@@ -112,3 +112,20 @@ This rendernode is technically not needed anymore since they fixed the bug that 
 ```
 
 </details>
+
+<details>
+<summary>ApparelTurret</summary>
+
+# CustomPath
+Meant to work with CompProperties_ApparelTurret. They automatically draw the turret defined in that comp.
+
+**Workers**
+* PawnRenderNode_ApparelTurret.
+
+**Nodes**
+* PawnRenderNodeWorker_ApparelTurret.
+
+**Properties**
+* No custom one, it has the base RenderNodeProperties fields.
+
+</details>
