@@ -13,6 +13,7 @@
 * [CompAbility_LaminarGlaive](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompAbility_LaminarGlaive)
 * [PlaceWorker_OnBuilding](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/PlaceWorker_OnBuilding)
 * [ThingClass_MoyoFabricationBench](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/ThingClass_MoyoFabricationBench)
+* [CompProperties_ApparelTurret](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompProperties_ApparelTurret)
 # HPF
 * [CompProperties_ResourceHarvestable](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/CompProperties_ResourceHarvestable)
 * [Mod Extension](https://github.com/nemomone3003/Moyo2.0-Blood_Stained_Business/wiki/Moyo2_HPF.ModExtension)
