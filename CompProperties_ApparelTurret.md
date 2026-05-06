@@ -4,6 +4,14 @@ Adds turrets to apparel.
 * **turretDef**: The ThingDef of the weapon that will become the turret.
 * **angleOffset**: Initial angle offset the turret will be spawned with.
 
+```xml
+<comps>
+  <li Class="Moyo2.CompProperties_ApparelTurret">
+    <turretDef>Gun_ChargeBlasterTurret</turretDef>
+    <angleOffset>-90</angleOffset>
+  </li>
+</comps>
+```
 ### Requirements
 For the turret to work you'll need to set up a PawnRenderNode with PawnRenderNode_ApparelTurret as it's class and PawnRenderNodeWorker_ApparelTurret and it's worker:
 
