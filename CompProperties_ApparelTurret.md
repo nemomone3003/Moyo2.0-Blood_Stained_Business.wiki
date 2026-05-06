@@ -1,0 +1,26 @@
+Adds turrets to apparel.
+
+### Fields
+* **turretDef**: The ThingDef of the weapon that will become the turret.
+* **angleOffset**: Initial angle offset the turret will be spawned with.
+
+### Requirements
+For the turret to work you'll need to set up a PawnRenderNode with PawnRenderNode_ApparelTurret as it's class and PawnRenderNodeWorker_ApparelTurret and it's worker:
+
+```xml
+<renderNodeProperties>
+  <li>
+    <nodeClass>Moyo2.PawnRenderNode_ApparelTurret</nodeClass>
+    <workerClass>Moyo2.PawnRenderNodeWorker_ApparelTurret</workerClass>
+    <parentTagDef>Body</parentTagDef>
+    <overrideMeshSize>(1, 1)</overrideMeshSize>
+    <baseLayer>20</baseLayer>
+    <pawnType>Any</pawnType>
+    <shaderTypeDef>Cutout</shaderTypeDef>
+    <drawData>
+      <dataWest>
+        <rotationOffset>180</rotationOffset>
+      </dataWest>
+    </drawData>
+  </li>
+</renderNodeProperties>
