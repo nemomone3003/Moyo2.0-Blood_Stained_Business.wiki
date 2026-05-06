@@ -13,8 +13,9 @@ Adds turrets to apparel.
 </comps>
 ```
 ### Requirements
-For the turret to work you'll need to set up a PawnRenderNode with PawnRenderNode_ApparelTurret as it's class and PawnRenderNodeWorker_ApparelTurret and it's worker:
-
+For the turret to work you'll need two things:
+* Set the apparel's tickerType to Normal.
+* Set up a PawnRenderNode with PawnRenderNode_ApparelTurret as it's class and PawnRenderNodeWorker_ApparelTurret and it's worker, like so:
 ```xml
 <renderNodeProperties>
   <li>
